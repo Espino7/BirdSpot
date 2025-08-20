@@ -1,0 +1,27 @@
+.mosaico {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px;
+}
+
+.mosaico .item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    width: calc(33.333% - 4px); /* Para 3 columnas en desktop */
+    min-width: 140px; /* Tamaño mínimo en móviles */
+}
+
+.mosaico img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.mosaico img:hover {
+    transform: scale(1.05);
+}
